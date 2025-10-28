@@ -1,0 +1,6 @@
+[
+  { "id": 1, "nombre": "Remera básica", "precio": 12000 },
+  { "id": 2, "nombre": "Pantalón jogger", "precio": 18000 },
+  { "id": 3, "nombre": "Buzo oversize", "precio": 25000 },
+  { "id": 4, "nombre": "Campera liviana", "precio": 32000 }
+]
